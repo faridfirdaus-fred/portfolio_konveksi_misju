@@ -1,16 +1,55 @@
-# React + Vite
+# Konveksi Misju
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Company profile and product catalog website for **Konveksi Misju**, a garment and bag manufacturing business.
 
-Currently, two official plugins are available:
+The site presents the workshop's story, product gallery, and partner information, and is intended as a single-page marketing presence for prospective clients.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **Hero section** with brand imagery
+- **Product gallery** covering ten bag and garment products
+- **About section** describing the workshop
+- **Partners section** for client and collaborator logos
+- **Responsive layout** with smooth section scrolling
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## Tech stack
 
-## Expanding the ESLint configuration
+| Layer | Choice |
+| --- | --- |
+| Framework | React 19 |
+| Build tool | Vite |
+| Styling | Tailwind CSS |
+| Linting | ESLint |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:5173 in your browser.
+
+### Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite dev server |
+| `npm run build` | Production build to `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Project structure
+
+```
+src/
+  components/    # Navbar, Hero, Hero_Bottom, About, Gallery, Partners, Footer
+  assets/        # Product and brand images
+  App.jsx        # Page composition
+  index.css      # Tailwind entry point
+public/          # Static assets (logo)
+```
+
+## Deployment
+
+The production build is a static bundle in `dist/`, deployable to any static host such as Vercel, Netlify, or Cloudflare Pages.
